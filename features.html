@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Features — InfraDestiny</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+    <style>
+      body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+    </style>
+  </head>
+  <body class="min-h-screen bg-slate-950 text-slate-100">
+    <!-- Nav -->
+    <header class="sticky top-0 z-40 backdrop-blur supports-[backdrop-filter]:bg-slate-950/70 bg-slate-950/80 border-b border-white/10">
+      <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <a href="index.html" class="flex items-center gap-2">
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-md bg-gradient-to-tr from-indigo-600 via-fuchsia-500 to-emerald-500"></span>
+            <span class="text-lg font-semibold tracking-tight">InfraDestiny</span>
+          </a>
+          <div class="hidden md:flex items-center gap-6 text-sm">
+            <a class="text-white" href="features.html">Features</a>
+            <a class="hover:text-white/90" href="impact.html">Impact</a>
+            <a class="hover:text-white/90" href="about.html">About</a>
+            <a class="hover:text-white/90" href="contact.html">Contact</a>
+          </div>
+          <div class="hidden md:flex items-center gap-2">
+            <select id="langSelect" class="rounded-md bg-slate-900/60 border border-white/10 px-2 py-1 text-xs">
+              <option value="en">English</option>
+              <option value="hi">हिन्दी</option>
+            </select>
+            <button id="themeToggle" class="inline-flex items-center gap-1 rounded-md border border-white/10 px-2 py-1 text-xs hover:bg-white/5">
+              <span class="hidden sm:inline">Theme</span>
+              <span id="themeIcon">🌙</span>
+            </button>
+          </div>
+          <div class="md:hidden">
+            <a href="contact.html" class="inline-flex items-center gap-2 rounded-md bg-indigo-600 px-3 py-1.5 text-sm font-medium hover:bg-indigo-700">
+              <i class="ph ph-paper-plane-tilt"></i>
+              <span>Get Started</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="py-12 border-b border-white/10" data-aos="fade-up">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h1 class="text-3xl font-bold" data-i18n="features_title">Features</h1>
+          <p class="mt-2 text-slate-300" data-i18n="built_for_bharat">Built for Bharat — minimal, responsive, and secure.</p>
+
+          <!-- Feature Grid -->
+          <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition">
+              <p class="font-medium">Aadhaar/Phone Onboarding</p>
+              <p class="text-sm text-slate-400 mt-1">Regional languages supported.</p>
+            </div>
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition">
+              <p class="font-medium">UPI & Voice Payments</p>
+              <p class="text-sm text-slate-400 mt-1">Vernacular commands.</p>
+            </div>
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition">
+              <p class="font-medium">Smart Finance Dashboard</p>
+              <p class="text-sm text-slate-400 mt-1">Expenses & income in ₹.</p>
+            </div>
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition">
+              <p class="font-medium">AI Assistant</p>
+              <p class="text-sm text-slate-400 mt-1">Savings tips & fraud alerts.</p>
+            </div>
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition">
+              <p class="font-medium">Gamified Literacy Hub</p>
+              <p class="text-sm text-slate-400 mt-1">Quizzes and badges.</p>
+            </div>
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition">
+              <p class="font-medium">Micro-Savings Engine</p>
+              <p class="text-sm text-slate-400 mt-1">Round-up to nearest ₹.</p>
+            </div>
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition">
+              <p class="font-medium">Vendor Onboarding</p>
+              <p class="text-sm text-slate-400 mt-1">QR catalog for local shops.</p>
+            </div>
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition">
+              <p class="font-medium">Offline / Low-Net Mode</p>
+              <p class="text-sm text-slate-400 mt-1">SMS/USSD flows.</p>
+            </div>
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition">
+              <p class="font-medium">Reports & Security</p>
+              <p class="text-sm text-slate-400 mt-1">PDF statements, encryption.</p>
+            </div>
+          </div>
+
+          <!-- Dummy Indian Data Cards -->
+          <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5">
+              <p class="text-sm text-slate-300">Expenses this month</p>
+              <p class="mt-1 text-2xl font-semibold">₹12,450</p>
+            </div>
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5">
+              <p class="text-sm text-slate-300">User</p>
+              <p class="mt-1 font-medium">Rajesh Kumar – Lucknow</p>
+            </div>
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5">
+              <p class="text-sm text-slate-300">Vendor</p>
+              <p class="mt-1 font-medium">Sharma Kirana Store – Jaipur</p>
+            </div>
+            <div class="rounded-xl border border-white/10 p-5 bg-white/5">
+              <p class="text-sm text-slate-300">Auto-saved</p>
+              <p class="mt-1 text-emerald-400 font-semibold">₹300 this week</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Demo Section -->
+      <section class="py-12" data-aos="fade-up" data-aos-delay="50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-8">
+          <!-- UPI / QR Demo -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h2 class="text-xl font-semibold">UPI / QR Payment (Demo)</h2>
+            <p class="text-sm text-slate-400 mt-1">Scan or click pay to simulate.</p>
+            <div class="mt-4 flex items-center gap-6">
+              <!-- Simple Inline QR (dummy) -->
+              <div class="rounded-lg bg-white p-3">
+                <svg width="140" height="140" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="120" height="120" fill="#fff"/>
+                  <rect x="8" y="8" width="28" height="28" fill="#000"/>
+                  <rect x="84" y="8" width="28" height="28" fill="#000"/>
+                  <rect x="8" y="84" width="28" height="28" fill="#000"/>
+                  <rect x="40" y="40" width="12" height="12" fill="#000"/>
+                  <rect x="60" y="40" width="8" height="8" fill="#000"/>
+                  <rect x="48" y="60" width="10" height="10" fill="#000"/>
+                  <rect x="70" y="70" width="16" height="16" fill="#000"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm text-slate-300">UPI: <span class="font-mono">upi://pay?pa=sharma@upi&am=500</span></p>
+                <button id="btnPay500" class="mt-3 inline-flex items-center rounded-md bg-indigo-600 px-4 py-2 font-medium hover:bg-indigo-700">Pay ₹500</button>
+              </div>
+            </div>
+            <!-- Modal -->
+            <div id="paymentModal" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/60">
+              <div class="w-[90%] max-w-md rounded-xl border border-white/10 bg-slate-900 p-6">
+                <p class="text-lg font-semibold">Payment Successful ✅</p>
+                <p class="mt-2 text-slate-300">Paid ₹500 to Sharma Kirana Store</p>
+                <div class="mt-4 text-right">
+                  <button id="closePaymentModal" class="inline-flex items-center rounded-md border border-white/20 px-4 py-2 hover:bg-white/5">Close</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Voice Payment Simulation -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h2 class="text-xl font-semibold">Voice Payments (Simulation)</h2>
+            <p class="text-sm text-slate-400 mt-1">Click mic for a simulated payment.</p>
+            <button id="voiceBtn" class="mt-4 inline-flex items-center gap-2 rounded-md bg-emerald-600 px-4 py-2 font-medium hover:bg-emerald-700">
+              <span class="inline-block h-2 w-2 rounded-full bg-white animate-pulse" id="voiceDot"></span>
+              <span>🎙️ Start</span>
+            </button>
+            <p id="voiceStatus" class="mt-3 text-slate-300">Idle</p>
+          </div>
+
+          <!-- Finance Dashboard -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h2 class="text-xl font-semibold">Finance Dashboard</h2>
+            <p class="text-sm text-slate-400 mt-1">Expenses vs Savings</p>
+            <canvas id="financeChart" height="130" class="mt-4"></canvas>
+            <div class="mt-5">
+              <p class="font-medium">Recent Transactions</p>
+              <ul class="mt-2 space-y-2 text-sm">
+                <li class="flex justify-between border-b border-white/10 pb-2"><span>Rajesh Kumar — Groceries</span><span>₹850</span></li>
+                <li class="flex justify-between border-b border-white/10 pb-2"><span>Ananya Sharma — Mobile Recharge</span><span>₹199</span></li>
+                <li class="flex justify-between"><span>Rajesh Kumar — Metro Card</span><span>₹300</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- AI Assistant -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h2 class="text-xl font-semibold">AI Assistant</h2>
+            <div class="mt-3 space-y-3">
+              <div id="chatWindow" class="h-40 overflow-y-auto rounded-lg border border-white/10 bg-slate-900/50 p-3 text-sm"></div>
+              <div class="flex gap-2">
+                <input id="chatInput" class="flex-1 rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm outline-none focus:border-indigo-500" placeholder="Ask e.g. How to save ₹1000?" />
+                <button id="chatSend" class="rounded-md bg-indigo-600 px-4 py-2 text-sm font-medium hover:bg-indigo-700">Send</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gamified Literacy Hub -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h2 class="text-xl font-semibold">Gamified Literacy Hub</h2>
+            <p class="text-sm text-slate-400 mt-1">Quiz: What is UPI?</p>
+            <div class="mt-4 grid gap-2">
+              <button class="quiz-option rounded-md border border-white/10 px-4 py-2 text-left hover:bg-white/5" data-correct="false">A. A type of bank account</button>
+              <button class="quiz-option rounded-md border border-white/10 px-4 py-2 text-left hover:bg-white/5" data-correct="true">B. Unified Payments Interface for instant transfers</button>
+              <button class="quiz-option rounded-md border border-white/10 px-4 py-2 text-left hover:bg-white/5" data-correct="false">C. A credit score</button>
+            </div>
+            <p id="quizResult" class="mt-3 text-sm"></p>
+          </div>
+
+          <!-- Micro-Savings Engine -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h2 class="text-xl font-semibold">Micro-Savings Engine</h2>
+            <p class="text-sm text-slate-400 mt-1">Transaction: ₹245.50 → Auto-round to ₹246</p>
+            <div class="mt-4">
+              <p class="text-sm">₹0.50 saved to wallet</p>
+            </div>
+          </div>
+
+          <!-- Vendor Onboarding -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h2 class="text-xl font-semibold">Vendor Onboarding</h2>
+            <form id="vendorForm" class="mt-4 grid gap-3">
+              <input name="shop" required placeholder="Shop Name" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+              <input name="city" required placeholder="City" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+              <input name="qr" type="file" accept="image/*" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+              <button class="rounded-md bg-emerald-600 px-4 py-2 text-sm font-medium hover:bg-emerald-700">Submit</button>
+            </form>
+            <p id="vendorResult" class="mt-3 text-sm"></p>
+          </div>
+
+          <!-- Reports Download -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h2 class="text-xl font-semibold">Reports</h2>
+            <p class="text-sm text-slate-400 mt-1">Download Monthly Report (PDF)</p>
+            <button id="btnDownloadPdf" class="mt-4 rounded-md bg-indigo-600 px-4 py-2 text-sm font-medium hover:bg-indigo-700">Download Monthly Report</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Finance Tools (Static Mode, JS-powered) -->
+      <section class="py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 class="text-2xl font-semibold">Finance Tools</h2>
+          <p class="text-slate-300 mt-1">Login, Expenses, Budget, Investments, Savings — all simulated locally.</p>
+
+          <div class="mt-8 grid lg:grid-cols-2 gap-8">
+            <!-- Login -->
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+              <h3 class="text-lg font-semibold">User Login (Static)</h3>
+              <form id="loginForm" class="mt-4 grid gap-3">
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <input name="name" required placeholder="Your Name (e.g., Rajesh Kumar)" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                  <input name="city" required placeholder="City (e.g., Lucknow)" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                </div>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <select name="role" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm">
+                    <option>Citizen</option>
+                    <option>Vendor</option>
+                    <option>Admin</option>
+                  </select>
+                  <select name="demo" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm">
+                    <option value="none">Select Demo User (optional)</option>
+                    <option value="rajesh">Rajesh Kumar — Lucknow</option>
+                    <option value="ananya">Ananya Sharma — Pune</option>
+                    <option value="amit">Amit Verma — Jaipur</option>
+                  </select>
+                  <button class="rounded-md bg-emerald-600 px-4 py-2 text-sm font-medium hover:bg-emerald-700 w-fit">Login</button>
+                </div>
+              </form>
+              <div class="mt-3 flex items-center gap-3">
+                <div id="userAvatar" class="h-9 w-9 rounded-full bg-indigo-600/80 flex items-center justify-center text-sm font-semibold">U</div>
+                <div class="text-sm">
+x                  <p id="loginStatus" class="text-slate-300">Not logged in</p>
+                  <p id="userTier" class="text-xs text-slate-400">Tier: —</p>
+                </div>
+                <button id="logoutBtn" class="ml-auto rounded-md border border-white/20 px-3 py-1.5 text-xs hover:bg-white/5">Logout</button>
+              </div>
+            </div>
+
+            <!-- User Profile -->
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+              <h3 class="text-lg font-semibold">User Profile</h3>
+              <form id="profileForm" class="mt-4 grid gap-3">
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <input name="name" placeholder="Full Name" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                  <input name="phone" placeholder="Phone (e.g., 9876543210)" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                </div>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <input name="city" placeholder="City" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                  <select name="language" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm">
+                    <option>English</option>
+                    <option>हिन्दी</option>
+                    <option>मराठी</option>
+                    <option>தமிழ்</option>
+                    <option>తెలుగు</option>
+                    <option>বাংলা</option>
+                  </select>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <select name="role" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm">
+                    <option>Citizen</option>
+                    <option>Vendor</option>
+                    <option>Admin</option>
+                  </select>
+                  <button class="rounded-md bg-indigo-600 px-4 py-2 text-sm font-medium hover:bg-indigo-700 w-fit">Save Profile</button>
+                </div>
+              </form>
+              <div class="mt-4 grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
+                <div class="rounded-lg bg-slate-900/50 border border-white/10 p-3">
+                  <p class="text-slate-400 text-xs">Points</p>
+                  <p id="statPoints" class="text-slate-100 font-medium">0</p>
+                </div>
+                <div class="rounded-lg bg-slate-900/50 border border-white/10 p-3">
+                  <p class="text-slate-400 text-xs">Expenses</p>
+                  <p id="statExpenseCount" class="text-slate-100 font-medium">0</p>
+                </div>
+                <div class="rounded-lg bg-slate-900/50 border border-white/10 p-3">
+                  <p class="text-slate-400 text-xs">Investments</p>
+                  <p id="statInvestCount" class="text-slate-100 font-medium">0</p>
+                </div>
+                <div class="rounded-lg bg-slate-900/50 border border-white/10 p-3">
+                  <p class="text-slate-400 text-xs">Savings Total</p>
+                  <p id="statSavingsTotal" class="text-slate-100 font-medium">₹0</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Expense Tracker -->
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+              <h3 class="text-lg font-semibold">Expense Tracker</h3>
+              <form id="expenseForm" class="mt-4 grid gap-3">
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <input name="title" required placeholder="Title (e.g., Groceries)" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                  <select name="category" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm">
+                    <option>Groceries</option>
+                    <option>Transport</option>
+                    <option>Bills</option>
+                    <option>Food</option>
+                    <option>Health</option>
+                    <option>Education</option>
+                    <option>Shopping</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <input name="amount" required step="0.01" type="number" placeholder="Amount in ₹ (e.g., 250)" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                  <input name="date" type="date" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                </div>
+                <button class="rounded-md bg-indigo-600 px-4 py-2 text-sm font-medium hover:bg-indigo-700 w-fit">Add Expense</button>
+              </form>
+              <div class="mt-4 text-sm">
+                <div class="flex flex-wrap items-center gap-3">
+                  <p class="text-slate-300">Total: <span id="expenseTotal">₹0</span></p>
+                  <select id="expenseFilter" class="rounded-md bg-slate-900/60 border border-white/10 px-2 py-1 text-xs">
+                    <option value="All">All Categories</option>
+                    <option>Groceries</option>
+                    <option>Transport</option>
+                    <option>Bills</option>
+                    <option>Food</option>
+                    <option>Health</option>
+                    <option>Education</option>
+                    <option>Shopping</option>
+                    <option>Other</option>
+                  </select>
+                  <input id="monthFilter" type="month" class="rounded-md bg-slate-900/60 border border-white/10 px-2 py-1 text-xs" />
+                  <button id="seedExpenses" class="rounded-md border border-white/20 px-2 py-1 text-xs hover:bg-white/5">Seed Dummy Data</button>
+                </div>
+                <canvas id="categoryChart" height="120" class="mt-3"></canvas>
+                <div class="mt-3 overflow-x-auto">
+                  <table class="min-w-full text-left text-xs">
+                    <thead class="text-slate-400">
+                      <tr>
+                        <th class="py-2">Date</th>
+                        <th class="py-2">Title</th>
+                        <th class="py-2">Category</th>
+                        <th class="py-2">Amount</th>
+                      </tr>
+                    </thead>
+                    <tbody id="expenseTable"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <!-- Budget System -->
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+              <h3 class="text-lg font-semibold">Budget</h3>
+              <form id="budgetForm" class="mt-4 grid gap-3">
+                <input name="monthly" required type="number" step="0.01" placeholder="Monthly Budget in ₹ (e.g., 15000)" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                <button class="rounded-md bg-emerald-600 px-4 py-2 text-sm font-medium hover:bg-emerald-700 w-fit">Set Budget</button>
+              </form>
+              <div class="mt-4 text-sm">
+                <p class="text-slate-300">Budget: <span id="budgetAmount">₹0</span></p>
+                <p class="text-slate-300">Spent: <span id="budgetSpent">₹0</span></p>
+                <p class="text-slate-300">Remaining: <span id="budgetRemaining">₹0</span></p>
+                <canvas id="budgetChart" height="120" class="mt-3"></canvas>
+              </div>
+            </div>
+
+            <!-- Investments -->
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+              <h3 class="text-lg font-semibold">Investments</h3>
+              <form id="investForm" class="mt-4 grid gap-3">
+                <input name="scheme" required placeholder="Scheme (e.g., PPF)" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                <input name="amount" required type="number" step="0.01" placeholder="Amount in ₹ (e.g., 1000)" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                <button class="rounded-md bg-indigo-600 px-4 py-2 text-sm font-medium hover:bg-indigo-700 w-fit">Add Investment</button>
+              </form>
+              <div class="mt-4 text-sm">
+                <p class="text-slate-300">Total Invested: <span id="investTotal">₹0</span></p>
+                <ul id="investList" class="mt-2 space-y-2"></ul>
+              </div>
+            </div>
+
+            <!-- Savings -->
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+              <h3 class="text-lg font-semibold">Savings</h3>
+              <form id="saveForm" class="mt-4 grid gap-3">
+                <input name="label" required placeholder="Label (e.g., Emergency)" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                <input name="amount" required type="number" step="0.01" placeholder="Amount in ₹ (e.g., 500)" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                <button class="rounded-md bg-emerald-600 px-4 py-2 text-sm font-medium hover:bg-emerald-700 w-fit">Add to Savings</button>
+              </form>
+              <div class="mt-4 text-sm">
+                <p class="text-slate-300">Total Saved: <span id="saveTotal">₹0</span></p>
+                <ul id="saveList" class="mt-2 space-y-2"></ul>
+              </div>
+            </div>
+
+            <!-- Rewards & Loyalty -->
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+              <h3 class="text-lg font-semibold">Rewards & Loyalty</h3>
+              <p class="text-sm text-slate-400">Earn points from spends. Simulate QR scan and redeem discounts.</p>
+              <div class="mt-4 grid gap-3 sm:grid-cols-2">
+                <div>
+                  <p class="text-slate-300 text-sm">Points: <span id="pointsTotal">0</span></p>
+                  <button id="btnSimulateQR" class="mt-2 rounded-md bg-indigo-600 px-3 py-2 text-sm font-medium hover:bg-indigo-700">Simulate QR Scan (+50)</button>
+                </div>
+                <form id="redeemForm" class="grid gap-2">
+                  <input name="points" type="number" min="50" step="50" placeholder="Points to Redeem (e.g., 100)" class="rounded-md bg-slate-900/60 border border-white/10 px-3 py-2 text-sm" />
+                  <button class="rounded-md bg-emerald-600 px-3 py-2 text-sm font-medium hover:bg-emerald-700">Redeem</button>
+                </form>
+              </div>
+              <p id="redeemResult" class="mt-3 text-sm"></p>
+              <div class="mt-3 text-xs text-slate-300">
+                <p>Tier: <span id="rewardsTier">Bronze</span> • Badges: <span id="rewardsBadges">—</span></p>
+              </div>
+              <div class="mt-3">
+                <p class="text-xs text-slate-400 mb-1">Recent Rewards Activity</p>
+                <ul id="rewardsHistory" class="text-xs space-y-1"></ul>
+              </div>
+              <div class="mt-4">
+                <p class="text-xs text-slate-400">Coming soon: Loyalty app for local shops — scan QR, earn points, redeem discounts.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 py-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-slate-400">
+        © 2025 InfraDestiny – Made in India 🇮🇳 | Smart India Hackathon 2025
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>try{AOS.init({duration:800, once:true, easing:'ease-out-cubic'});}catch(e){}</script>
+    <script src="assets/app.js"></script>
+  </body>
+  </html>
+
+

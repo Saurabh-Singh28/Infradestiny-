@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InfraDestiny — Swadeshi-first Smart Finance Platform</title>
+    <meta name="description" content="InfraDestiny — Swadeshi-first Smart Finance Platform" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <!-- Icons & Animations -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                500: '#6366F1',
+                600: '#585CE5',
+                700: '#4F46E5'
+              },
+              accent: '#22C55E',
+              ink: '#0B1220'
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji'; }
+    </style>
+  </head>
+  <body class="min-h-screen bg-slate-950 text-slate-100">
+    <!-- Nav -->
+    <header class="sticky top-0 z-40 backdrop-blur supports-[backdrop-filter]:bg-slate-950/70 bg-slate-950/80 border-b border-white/10">
+      <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <a href="index.html" class="flex items-center gap-2">
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-md bg-gradient-to-tr from-primary-600 via-fuchsia-500 to-emerald-500"></span>
+            <span class="text-lg font-semibold tracking-tight">InfraDestiny</span>
+          </a>
+          <div class="hidden md:flex items-center gap-6 text-sm">
+            <a class="hover:text-white/90" href="features.html">Features</a>
+            <a class="hover:text-white/90" href="impact.html">Impact</a>
+            <a class="hover:text-white/90" href="about.html">About</a>
+            <a class="hover:text-white/90" href="contact.html">Contact</a>
+          </div>
+          <div class="md:hidden">
+            <a href="features.html" class="inline-flex items-center rounded-md bg-primary-600 px-3 py-1.5 text-sm font-medium hover:bg-primary-700">Explore</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden" data-aos="fade-up">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-br from-primary-700/40 via-indigo-500/20 to-emerald-500/20"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+              InfraDestiny
+            </h1>
+            <p class="mt-3 text-xl text-slate-300">Swadeshi-first Smart Finance Platform</p>
+            <p class="mt-6 text-slate-300 max-w-xl">
+              Inclusive finance for Bharat — fast onboarding with Aadhaar/Phone, UPI & voice
+              payments, micro-savings, literacy, and a secure, smart dashboard for everyone.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-3" data-aos="fade-up" data-aos-delay="100">
+              <a href="features.html" class="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-5 py-3 font-medium hover:bg-primary-700">
+                <i class="ph ph-compass"></i>
+                <span>Explore Features</span>
+              </a>
+              <a href="contact.html" class="inline-flex items-center gap-2 rounded-lg border border-white/20 px-5 py-3 font-medium hover:bg-white/5">
+                <i class="ph ph-paper-plane-tilt"></i>
+                <span>Get Started</span>
+              </a>
+            </div>
+          </div>
+          <div class="relative" data-aos="zoom-in" data-aos-delay="150">
+            <div class="pointer-events-none absolute -top-10 -left-10 h-72 w-72 rounded-full bg-primary-600/30 blur-3xl"></div>
+            <div class="pointer-events-none absolute bottom-0 right-0 h-72 w-72 rounded-full bg-emerald-500/20 blur-3xl"></div>
+            <div class="relative rounded-2xl border border-white/10 bg-white/5 p-6 shadow-xl backdrop-blur">
+              <div class="grid grid-cols-2 gap-4">
+                <div class="rounded-xl bg-white/5 p-4">
+                  <p class="text-sm text-slate-300">Expenses this month</p>
+                  <p class="mt-2 text-2xl font-semibold">₹12,450</p>
+                </div>
+                <div class="rounded-xl bg-white/5 p-4">
+                  <p class="text-sm text-slate-300">Auto-saved (week)</p>
+                  <p class="mt-2 text-2xl font-semibold text-emerald-400">₹300</p>
+                </div>
+                <div class="rounded-xl bg-white/5 p-4">
+                  <p class="text-sm text-slate-300">User</p>
+                  <p class="mt-2 text-lg font-medium">Rajesh Kumar</p>
+                  <p class="text-sm text-slate-400">Lucknow</p>
+                </div>
+                <div class="rounded-xl bg-white/5 p-4">
+                  <p class="text-sm text-slate-300">Vendor</p>
+                  <p class="mt-2 text-lg font-medium">Sharma Kirana Store</p>
+                  <p class="text-sm text-slate-400">Jaipur</p>
+                </div>
+              </div>
+              <p class="mt-4 text-sm text-slate-400">Preview: Smart charts, UPI/Voice, AI tips & more.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="py-16 border-t border-white/10" data-aos="fade-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl font-semibold">About InfraDestiny</h2>
+        <p class="mt-4 text-slate-300 max-w-3xl">
+          Built for Tier-2/3 India, InfraDestiny promotes inclusion with Aadhaar/Phone onboarding,
+          UPI & voice payments in regional languages, micro-savings that round-up change, a
+          literacy hub with quizzes, and secure encrypted transactions — all in a modern, minimal
+          experience.
+        </p>
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition" data-aos="fade-up" data-aos-delay="50">
+            <p class="font-medium inline-flex items-center gap-2"><i class="ph ph-identification-card"></i> Inclusive Onboarding</p>
+            <p class="text-sm text-slate-400 mt-1">Aadhaar/Phone + regional language.</p>
+          </div>
+          <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition" data-aos="fade-up" data-aos-delay="100">
+            <p class="font-medium inline-flex items-center gap-2"><i class="ph ph-piggy-bank"></i> Micro-Savings</p>
+            <p class="text-sm text-slate-400 mt-1">Auto round-up spare change.</p>
+          </div>
+          <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition" data-aos="fade-up" data-aos-delay="150">
+            <p class="font-medium inline-flex items-center gap-2"><i class="ph ph-graduation-cap"></i> Financial Literacy</p>
+            <p class="text-sm text-slate-400 mt-1">Quizzes, badges, and tips.</p>
+          </div>
+          <div class="rounded-xl border border-white/10 p-5 bg-white/5 hover:bg-white/[0.07] transition" data-aos="fade-up" data-aos-delay="200">
+            <p class="font-medium inline-flex items-center gap-2"><i class="ph ph-shield-check"></i> Secure Payments</p>
+            <p class="text-sm text-slate-400 mt-1">UPI, QR, and encryption.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coming Soon Preview -->
+    <section class="py-16 border-t border-white/10" data-aos="fade-up">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h3 class="text-xl font-semibold">Coming Soon</h3>
+        <div class="mt-6 grid md:grid-cols-3 gap-4">
+          <div class="rounded-xl border border-white/10 p-5 bg-white/5">
+            <p class="font-medium">AI Chatbot Concierge</p>
+            <p class="text-sm text-slate-400 mt-1">Bookings, FAQs, food orders, complaints in many languages.</p>
+          </div>
+          <div class="rounded-xl border border-white/10 p-5 bg-white/5">
+            <p class="font-medium">Carbon Footprint</p>
+            <p class="text-sm text-slate-400 mt-1">Greener tips like taking a bus to save ~2kg CO₂.</p>
+          </div>
+          <div class="rounded-xl border border-white/10 p-5 bg-white/5">
+            <p class="font-medium">Smart Retail Assistant</p>
+            <p class="text-sm text-slate-400 mt-1">Predicts fast-selling items from past sales.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-slate-400">
+        © 2025 InfraDestiny – Made in India 🇮🇳 | Smart India Hackathon 2025
+      </div>
+    </footer>
+    <!-- AOS Animations -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>try{AOS.init({duration:800, once:true, easing:'ease-out-cubic'});}catch(e){}</script>
+  </body>
+  </html>
